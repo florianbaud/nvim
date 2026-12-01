@@ -57,6 +57,7 @@ vim.lsp.enable {
   "lua_ls",
   "stylua",
   "ty",
+  "yamlls",
   -- "tsc",
   "vtsls",
   "marksman",
