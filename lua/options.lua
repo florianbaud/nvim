@@ -28,6 +28,13 @@ vim.opt.completeopt = "menuone,longest,noinsert"
 vim.opt.pummaxwidth = 100
 vim.opt.shortmess:append "c"
 vim.opt.clipboard:append "unnamedplus"
+vim.g.clipboard = {
+  name = "OSC 52",
+  copy = {
+    ['+'] = require('vim.ui.clipboard.osc52').copy('+'),
+    ['*'] = require('vim.ui.clipboard.osc52').copy('*'),
+  },
+}
 vim.opt.isfname:append "@-@"
 -- vim.opt.guicursor = ""
 vim.opt.scrolloff = 8
