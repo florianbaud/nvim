@@ -53,6 +53,20 @@ vim.lsp.config("ty", {
 
 vim.lsp.config("tsc", {})
 
+vim.lsp.config("yamlls",
+  {
+    settings =
+    {
+      yaml =
+      {
+        schemas = {
+          ["https://raw.githubusercontent.com/canonical/cloud-init/main/cloudinit/config/schemas/versions.schema.cloud-config.json"] =
+          "cloud-init.yaml"
+        }
+      }
+    }
+  })
+
 vim.lsp.enable {
   "lua_ls",
   "stylua",
