@@ -72,6 +72,8 @@ vim.lsp.enable {
   "stylua",
   "ty",
   "yamlls",
+  "terraform_lsp",
+  "ansiblels",
   -- "tsc",
   "vtsls",
   "marksman",
